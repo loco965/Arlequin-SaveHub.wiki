@@ -5,9 +5,9 @@
 ### 🗂️ Secciones disponibles
 Utiliza el menú lateral de la derecha o los siguientes enlaces para navegar por la documentación:
 
-* **[Guía Avanzada de Diagnóstico](Guia-de-Diagnostico):** Aprende a interpretar los logs y a solucionar problemas si un juego no se detecta de forma automática.
+* **[Guía Avanzada de Diagnóstico](2.-Guia-de-Diagnostico):** Aprende a interpretar los logs y a solucionar problemas si un juego no se detecta de forma automática.
 * **[🔰 Guía de Uso para Principiantes](1.-Guia-de-Uso-para-Principiantes):** Si no tienes experiencia con la informática, empieza por aquí. Explicaciones paso a paso sin tecnicismos para proteger tus partidas en un minuto.
-* **[Manual de Compilación](Manual-de-Compilacion):** Instrucciones detalladas paso a paso para empaquetar el código fuente en un único archivo ejecutable `.exe` para Windows.
+* **[Manual de Compilación](3.-Manual-de-Compilacion):** Instrucciones detalladas paso a paso para empaquetar el código fuente en un único archivo ejecutable `.exe` para Windows.
 
 ---
 *Si encuentras algún error en la documentación o quieres sugerir una mejora para la base de datos de rutas, puedes abrir un hilo en la sección de **Issues**.*
