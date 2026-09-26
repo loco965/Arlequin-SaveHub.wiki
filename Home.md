@@ -1,0 +1,12 @@
+# 📖 Documentación de Arlequin SaveHub
+
+¡Bienvenido a la Wiki oficial de **Arlequin SaveHub**! Aquí encontrarás guías detalladas, explicaciones técnicas y manuales de resolución de problemas que no se incluyen en la página principal para mantenerla limpia y accesible.
+
+### 🗂️ Secciones disponibles
+Utiliza el menú lateral de la derecha o los siguientes enlaces para navegar por la documentación:
+
+* **[Guía Avanzada de Diagnóstico](Guia-de-Diagnostico):** Aprende a interpretar los logs y a solucionar problemas si un juego no se detecta de forma automática.
+* **[Manual de Compilación](Manual-de-Compilacion):** Instrucciones detalladas paso a paso para empaquetar el código fuente en un único archivo ejecutable `.exe` para Windows.
+
+---
+*Si encuentras algún error en la documentación o quieres sugerir una mejora para la base de datos de rutas, puedes abrir un hilo en la sección de **Issues**.*
