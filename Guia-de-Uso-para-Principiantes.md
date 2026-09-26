@@ -11,7 +11,7 @@ Nada más abrir el programa, Windows te mostrará una ventana preguntándote si 
 
 ---
 
-## 🔍 2. ¿Qué significan los colores y símbolos de la lista?
+## 🔍 2. ¿Qué significan los símbolos de la lista?
 Cuando el programa se abre, hace un escaneo automático de tu ordenador. Verás tus juegos organizados en una lista con diferentes marcas:
 
 * **🟢 [👍 Copia Ok] Juego:** Significa que el programa ha encontrado tus partidas en el ordenador y que **ya tienes una copia guardada a salvo**.
@@ -25,7 +25,7 @@ Cuando el programa se abre, hace un escaneo automático de tu ordenador. Verás 
 ## 💾 3. Cómo hacer una Copia de Seguridad (Backup)
 Hacer una copia es como congelar el estado actual de tu partida por si pasa algo malo en el futuro.
 
-1. Busca tu juego en la lista y **haz clic sobre él** para seleccionarlo (se pondrá de color azul). *Consejo: Puedes seleccionar varios juegos a la vez.*
+1. Busca tu juego en la lista y **haz clic sobre él** para seleccionarlo (se pondrá de color verde). *Consejo: Puedes seleccionar varios juegos a la vez.*
 2. Haz clic en el botón verde de abajo: **💾 Respaldar Save(s)**.
 3. Espera un segundo. Te saldrá un mensaje diciendo *"¡Backup completado!"*.
 4. **¿Dónde se guardan?** Ve a tu Escritorio de Windows. Verás una carpeta nueva llamada **`Backup Saves`**. Ahí dentro está tu tesoro a salvo.
@@ -44,6 +44,18 @@ Imagina que un juego se te ha roto, se te han borrado los datos sin querer, o te
 
 ---
 
+## 💻 5. ¿Vas a formatear el PC o a cambiar de ordenador?
+Si vas a reinstalar Windows o te has comprado un ordenador nuevo, este es el truco definitivo para no perder nada:
+
+1. Antes de formatear, haz una copia de seguridad de todos tus juegos con el programa.
+2. Ve a tu Escritorio y **copia la carpeta entera llamada `Backup Saves` en un pendrive o disco duro externo**.
+3. Una vez que tengas tu PC limpio o el ordenador nuevo listo, **vuelve a pegar esa carpeta `Backup Saves` exactamente en el Escritorio**.
+4. Abre Arlequin SaveHub. Al escanear, el programa reconocerá al instante todas tus partidas guardadas del pendrive. Solo tendrás que seleccionarlas y darle al botón rojo **🔄 Restaurar Save(s)** para devolverlas a su sitio.
+
+*💡 Nota: Si por comodidad prefieres guardar tus partidas en el pendrive directamente sin mover archivos, puedes pulsar el botón **"Cambiar"** dentro del programa y seleccionar tu pendrive como la carpeta de guardado principal.*
+
+---
+
 ## 💡 Consejos de Oro
 * **Usa el botón "Escanear":** Si instalas un juego nuevo o acabas de jugar, dale al botón azul **🔍 ESCANEAR SAVES** para que el programa refresque la lista con los últimos cambios.
-* **¡No borres la carpeta del Escritorio!** La carpeta `Backup Saves` que aparece en tu Escritorio es donde están guardadas todas tus copias. Si la borras, perderás el historial de tus partidas respaldadas.
+* **¡No borres la carpeta del Escritorio!** La carpeta `Backup Saves` que aparece en tu Escritorio es donde están guardadas todas tus copias. Si la borras de tu PC habitual, perderás el historial de tus partidas respaldadas.
