@@ -6,6 +6,7 @@
 Utiliza el menú lateral de la derecha o los siguientes enlaces para navegar por la documentación:
 
 * **[Guía Avanzada de Diagnóstico](Guia-de-Diagnostico):** Aprende a interpretar los logs y a solucionar problemas si un juego no se detecta de forma automática.
+* **[🔰 Guía de Uso para Principiantes](Guia-de-Uso-para-Principiantes):** Si no tienes experiencia con la informática, empieza por aquí. Explicaciones paso a paso sin tecnicismos para proteger tus partidas en un minuto.
 * **[Manual de Compilación](Manual-de-Compilacion):** Instrucciones detalladas paso a paso para empaquetar el código fuente en un único archivo ejecutable `.exe` para Windows.
 
 ---
