@@ -6,8 +6,8 @@
 Utiliza el menú lateral de la derecha o los siguientes enlaces para navegar por la documentación:
 
 * **[🔰 Guía de Uso para Principiantes](1.-Guia-de-Uso-para-Principiantes):** Si no tienes experiencia con la informática, empieza por aquí. Explicaciones paso a paso sin tecnicismos para proteger tus partidas en un minuto.
-* **[Guía Avanzada de Diagnóstico](2.-Guia-de-Diagnostico):** Aprende a interpretar los logs y a solucionar problemas si un juego no se detecta de forma automática.
-* **[Manual de Compilación](3.-Manual-de-Compilacion):** Instrucciones detalladas paso a paso para empaquetar el código fuente en un único archivo ejecutable `.exe` para Windows.
+* **[🩺Guía Avanzada de Diagnóstico](2.-Guia-de-Diagnostico):** Aprende a interpretar los logs y a solucionar problemas si un juego no se detecta de forma automática.
+* **[🛠️Manual de Compilación](3.-Manual-de-Compilacion):** Instrucciones detalladas paso a paso para empaquetar el código fuente en un único archivo ejecutable `.exe` para Windows.
 * **[❓ Preguntas Frecuentes (FAQ)](4.-Preguntas-Frecuentes-(FAQ)):** Respuestas rápidas a las dudas más comunes sobre la seguridad de tus archivos, errores de permisos y uso de la nube.
 * **[🐛 Reportar Problemas y Sugerir Juegos](5.-Reportar-Problemas-o-Sugerir-Juegos):** Guía rápida para avisar sobre fallos del programa o enviar las rutas de nuevos juegos para añadirlos a la base de datos global.
 
